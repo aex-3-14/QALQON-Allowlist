@@ -670,3 +670,4 @@ kimovil.com
 technical.city
 monkeytype.com
 play.type.racer.com
+github-cloud.s3.amazonaws.com
