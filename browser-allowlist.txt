@@ -1,1 +1,2 @@
 com.vivaldi.browser
+com.mi.globalbrowser
